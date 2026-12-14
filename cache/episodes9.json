@@ -145,5 +145,6 @@
 {"releaseId":10425,"items":[]},
 {"releaseId":10426,"items":[]},
 {"releaseId":10427,"items":[]},
-{"releaseId":10428,"items":[]}
+{"releaseId":10428,"items":[]},
+{"releaseId":10430,"items":[{"id":"a3740863-8ccd-4586-bb6b-a2b18ce74330","name":"","nameEnglish":"","updatedAt":"2026-12-13T21:07:58+00:00","ordinal":1,"sortOrder":1,"hls_480":"https://cache.libria.fun/videos/media/ts/10430/1/480/683ac7777e02d7edfdba1382e90a59f8.m3u8","hls_720":"https://cache.libria.fun/videos/media/ts/10430/1/720/ca9e5d9b14e212eeddd4aae7acaca062.m3u8","hls_1080":"https://cache.libria.fun/videos/media/ts/10430/1/1080/7ef00071cb52e2837b895392c9a94ff8.m3u8","duration":6579,"rutubeId":null,"youtubeId":null,"opening":{"stop":25,"start":1},"ending":{"stop":6572,"start":6355},"preview":{"src":"/storage/releases/episodes/previews/10430/1/elyuZJayHBWojAoF.jpg"}}]}
 ]
